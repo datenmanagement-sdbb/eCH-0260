@@ -338,6 +338,11 @@ Nicht zu liefern z. B. bei Repetenten ohne Lehrvertrag</xs:documentation>
 					<xs:documentation xml:lang="de">Freitext-Bemerkungsfeld</xs:documentation>
 				</xs:annotation>
 			</xs:element>
+			<xs:element name="attachment" type="eCH-0260:attachmentType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation xml:lang="de">Beilagen im PDF-Format</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 		</xs:sequence>
 	</xs:complexType>
 	<xs:complexType name="schoolAttendanceType">
@@ -552,6 +557,11 @@ Nicht zu liefern z. B. bei Repetenten ohne Lehrvertrag</xs:documentation>
 					<xs:documentation xml:lang="de">Prüfungselemente (inkl. Noten pro Fach. Es muss sichergestellt werden, dass die Note nach Ablauf Beschwerdefrist nicht mehr geändert werden kann)</xs:documentation>
 				</xs:annotation>
 			</xs:element>
+			<xs:element name="attachment" type="eCH-0260:attachmentType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation xml:lang="de">Beilagen im PDF-Format</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 		</xs:sequence>
 	</xs:complexType>
 	<xs:complexType name="QPgradesResponseType">
@@ -745,18 +755,18 @@ Nicht zu liefern z. B. bei Repetenten ohne Lehrvertrag</xs:documentation>
 			<xs:documentation xml:lang="de">Bewerbungskontakt</xs:documentation>
 		</xs:annotation>
 		<xs:sequence>
-			<xs:element name="companyName" type="eCH-0108:unitNameType">
+			<xs:element name="companyName" type="eCH-0010:organisationNameType">
 				<xs:annotation>
 					<xs:documentation xml:lang="de">Name des Unternehmens
 </xs:documentation>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="companyAdditionalName" type="eCH-0108:unitNameType" minOccurs="0">
+			<xs:element name="companyAdditionalName" type="eCH-0010:organisationNameType" minOccurs="0">
 				<xs:annotation>
 					<xs:documentation xml:lang="de">Namenszusatz 1</xs:documentation>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="companyTranslatedName" type="eCH-0108:unitNameType" minOccurs="0">
+			<xs:element name="companyTranslatedName" type="eCH-0010:organisationNameType" minOccurs="0">
 				<xs:annotation>
 					<xs:documentation xml:lang="de">Namenszusatz 2</xs:documentation>
 				</xs:annotation>
@@ -1683,6 +1693,16 @@ Boolean mit Wert «true», falls Erleichterungen vom Prüfungsorgan vorliegen (d
 			<xs:element name="organisationName" type="eCH-0010:organisationNameType">
 				<xs:annotation>
 					<xs:documentation xml:lang="de">Name des Unternehmens</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="companyAdditionalName" type="eCH-0010:organisationNameType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation xml:lang="de">Namenszusatz 1</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="companyTranslatedName" type="eCH-0010:organisationNameType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation xml:lang="de">Namenszusatz 2</xs:documentation>
 				</xs:annotation>
 			</xs:element>
 			<xs:element name="mainAddress" type="eCH-0108:mainAddressType">
